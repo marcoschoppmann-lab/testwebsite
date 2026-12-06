@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testseite – Marco Schoppmann</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(60% 60% at 50% 0%, #16324a 0%, #0b1220 60%, #070b12 100%);
+    color: #e8eef6; padding: 24px;
+  }
+  main { width: min(680px, 100%); }
+  h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); margin: 0 0 .4rem; letter-spacing: -.02em; }
+  p.lead { color: #9db0c6; margin: 0 0 1.6rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+  .card {
+    background: rgba(255,255,255,.045); border: 1px solid rgba(255,255,255,.09);
+    border-radius: 14px; padding: 14px 16px;
+  }
+  .card dt { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: #7f93aa; margin: 0 0 6px; }
+  .card dd { margin: 0; font-size: .95rem; word-break: break-word; }
+  .ok { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: #6ee7a8; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: #6ee7a8; box-shadow: 0 0 0 4px rgba(110,231,168,.15); }
+  footer { margin-top: 1.8rem; font-size: .8rem; color: #64768c; }
+  a { color: #7cc4ff; }
+</style>
+</head>
+<body>
+<main>
+  <span class="ok"><span class="dot"></span>Seite wird ausgeliefert</span>
+  <h1>Testseite läuft</h1>
+  <p class="lead">Statisches Placeholder-Deployment über GitHub Pages. Ersetze den Inhalt dieser Datei, Push, fertig.</p>
+
+  <div class="grid">
+    <div class="card"><dl><dt>Uhrzeit (lokal)</dt><dd id="clock">–</dd></dl></div>
+    <div class="card"><dl><dt>Viewport</dt><dd id="vp">–</dd></dl></div>
+    <div class="card"><dl><dt>User-Agent</dt><dd id="ua" style="font-size:.8rem">–</dd></dl></div>
+    <div class="card"><dl><dt>Letzte Änderung</dt><dd>07.12.2026</dd></dl></div>
+  </div>
+
+  <footer>Quelle: <a href="https://github.com/marcoschoppmann-lab/testwebsite">marcoschoppmann-lab/testwebsite</a> · öffentliches Demo-Repo</footer>
+</main>
+<script>
+  const tick = () => {
+    document.getElementById('clock').textContent =
+      new Date().toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'medium' });
+    document.getElementById('vp').textContent = innerWidth + ' × ' + innerHeight + ' px';
+    document.getElementById('ua').textContent = navigator.userAgent;
+  };
+  tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
