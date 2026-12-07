@@ -294,8 +294,25 @@
   .foot-links{display:flex;gap:18px;flex-wrap:wrap}
   .disabled{color:#5f6d67;border-bottom:1px dotted #38463f}
 
+  /* ---------- Hintergrundbild: liegt fest hinter der Seite, die sich darüber aufbaut ---------- */
+  .pagebg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:var(--paper)}
+  .pagebg picture{display:block}
+  .pagebg img{
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 46%;
+    display:block;opacity:0;transform:scale(1.06);
+    animation:bgBuild 2.4s var(--ease) .05s forwards;
+  }
+  .pagebg::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(245,244,236,0) 0%,rgba(245,244,236,.08) 28%,rgba(245,244,236,.24) 58%,rgba(245,244,236,.62) 86%,rgba(245,244,236,.92) 100%);
+  }
+  @keyframes bgBuild{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:scale(1)}}
+  @media(max-width:760px){ .pagebg img{object-position:50% 52%} }
+  @media print{ .pagebg{display:none} }
+
   @media(prefers-reduced-motion:reduce){
     *{animation:none!important;transition:none!important}
+    .pagebg img{animation:none!important;opacity:1!important;transform:none!important}
     .reveal,.reveal-x{opacity:1!important;transform:none!important}
     .tl-line{display:none!important}
     .tl-stop::before{border-color:var(--accent)!important}
@@ -346,6 +363,12 @@
 <noscript><style>.reveal,.reveal-x{opacity:1!important;transform:none!important}.tl-line{width:100%!important;height:100%!important}</style></noscript>
 </head>
 <body>
+<div class="pagebg" aria-hidden="true">
+  <picture>
+    <source srcset="img/hintergrund.webp" type="image/webp">
+    <img src="img/hintergrund.jpg" alt="" width="1920" height="1078" decoding="async">
+  </picture>
+</div>
 <a class="skip" href="#main">Zum Inhalt springen</a>
 
 <div class="progress" aria-hidden="true"><span id="bar"></span></div>

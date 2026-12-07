@@ -259,8 +259,25 @@
   .foot-links{display:flex;gap:18px;flex-wrap:wrap}
   .disabled{color:#5f7180;border-bottom:1px dotted #3a4b57}
 
+  /* ---------- Hintergrundbild: liegt fest hinter der Seite, die sich darüber aufbaut ---------- */
+  .pagebg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:var(--paper)}
+  .pagebg picture{display:block}
+  .pagebg img{
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;
+    display:block;opacity:0;transform:scale(1.06);
+    animation:bgBuild 2.4s var(--ease) .05s forwards;
+  }
+  .pagebg::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(243,244,242,0) 0%,rgba(243,244,242,.08) 28%,rgba(243,244,242,.24) 58%,rgba(243,244,242,.62) 86%,rgba(243,244,242,.92) 100%);
+  }
+  @keyframes bgBuild{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:scale(1)}}
+  @media(max-width:760px){ .pagebg img{object-position:50% 46%} }
+  @media print{ .pagebg{display:none} }
+
   @media(prefers-reduced-motion:reduce){
     *{animation:none!important;transition:none!important}
+    .pagebg img{animation:none!important;opacity:1!important;transform:none!important}
     .reveal{opacity:1!important;transform:none!important}
     .ticks .axis{display:none!important}
     h1 em .u::after{transform:scaleX(1)!important}
@@ -304,6 +321,12 @@
 </style>
 </head>
 <body>
+<div class="pagebg" aria-hidden="true">
+  <picture>
+    <source srcset="img/hintergrund.webp" type="image/webp">
+    <img src="img/hintergrund.jpg" alt="" width="1920" height="1078" decoding="async">
+  </picture>
+</div>
 <a class="skip" href="#main">Zum Inhalt springen</a>
 
 <div class="progress" aria-hidden="true"><span id="bar"></span></div>
