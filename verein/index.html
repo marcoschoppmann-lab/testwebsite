@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Verein der Unternehmer – zwei Entwurfsrichtungen für die Startseite</title>
 <meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.verein-der-unternehmer.de/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Verein der Unternehmer">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://www.verein-der-unternehmer.de/">
+<meta property="og:title" content="Verein der Unternehmer – zwei Entwurfsrichtungen für die Startseite">
+<meta property="og:description" content="Zwei visuelle Richtungen für die Startseite des Vereins der Unternehmer.">
+<meta name="theme-color" content="#172632">
 <style>
   :root{--ink:#172632;--paper:#f3f4f2;--line:#d5d8d3;--muted:#6d7d88;--accent:#a35d3e}
   *{box-sizing:border-box}
@@ -29,10 +37,14 @@
   .more::after{content:" →"}
   .note{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 60px;font-size:14px;color:var(--muted);max-width:46em}
   .note strong{color:var(--ink)}
+  .draft .d-long,.draft .d-short{opacity:.86;letter-spacing:.09em;text-transform:uppercase;font-size:12px}
+  .draft .d-date{opacity:.62;letter-spacing:0;text-transform:none;font-size:12px}
+  .draft .d-short{display:none}
+  @media(max-width:640px){.draft .d-long{display:none}.draft .d-short{display:inline;font-size:10px}}
 </style>
 </head>
 <body>
-<div class="draft">Entwurf · nicht veröffentlicht · Arbeitsstand 07.12.2026</div>
+<div class="draft"><span class="d-long">Entwurf · Vorschau für www.verein-der-unternehmer.de · Arbeitsstand 07.12.2026</span><span class="d-short">Entwurf · Vorschau www.verein-der-unternehmer.de</span></div>
 <div class="wrap">
   <header>
     <p class="eyebrow">Verein der Unternehmer · Startseite</p>

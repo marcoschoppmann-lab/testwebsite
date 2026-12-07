@@ -6,6 +6,14 @@
 <title>Verein der Unternehmer – Variante B · Geordneter Schritt (Entwurf)</title>
 <meta name="description" content="Entwurf, Variante B: vertrauliches, unentgeltliches Erstgespräch für Inhaber kleiner und mittlerer Betriebe in München und Umland.">
 <meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.verein-der-unternehmer.de/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Verein der Unternehmer">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://www.verein-der-unternehmer.de/">
+<meta property="og:title" content="Verein der Unternehmer – Erste Hilfe für den Mittelstand">
+<meta property="og:description" content="Vertrauliches, unentgeltliches Erstgespräch für Inhaber kleiner und mittlerer Betriebe in München und Umland.">
+<meta name="theme-color" content="#1d2d29">
 <style>
   :root{
     --ink:#1d2d29;
@@ -304,6 +312,32 @@
     .variants .wrap{gap:10px;padding-top:6px;padding-bottom:6px}
     .lage .lh{flex-direction:column;align-items:flex-start;gap:4px}
   }
+  /* Anlass-Details */
+  .case .lead-line{margin:0 0 14px}
+  .case .causes{margin:0 0 16px;padding:0;list-style:none}
+  .case .causes li{position:relative;padding-left:16px;font-size:14.6px;color:var(--ink-70);margin:0 0 6px;line-height:1.55}
+  .case .causes li::before{content:"";position:absolute;left:0;top:.68em;width:6px;height:1px;background:var(--accent)}
+  .case details.more summary{
+    cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:9px;
+    font-size:13.5px;color:var(--accent);font-weight:600;
+    padding:5px 0;border-bottom:1px solid transparent;transition:border-color .3s
+  }
+  .case details.more summary::-webkit-details-marker{display:none}
+  .case details.more summary::after{content:"→";transition:transform .3s var(--ease)}
+  .case details.more summary:hover{border-bottom-color:var(--accent)}
+  .case details.more[open] summary::after{transform:rotate(90deg)}
+  .case .det{padding-top:12px;animation:fadein .45s var(--ease)}
+  .case .det ul{margin:0 0 14px;padding-left:16px;color:var(--ink-70);font-size:14.6px;line-height:1.55}
+  .case .det li{margin:0 0 5px}
+  .case .det .edge{margin:0;font-size:13.2px;color:var(--ink-45);border-left:2px solid var(--accent);padding-left:10px;line-height:1.5}
+  .draft .d-long,.draft .d-short{opacity:.86;letter-spacing:.09em;text-transform:uppercase;font-size:12px}
+  .draft .d-date{opacity:.62;letter-spacing:0;text-transform:none;font-size:12px}
+  .draft .d-short{display:none}
+  @media(max-width:640px){
+    .draft{padding:8px 14px}
+    .draft .d-long,.draft .d-date{display:none}
+    .draft .d-short{display:inline;font-size:10px;letter-spacing:.06em}
+  }
 </style>
 <noscript><style>.reveal,.reveal-x{opacity:1!important;transform:none!important}.tl-line{width:100%!important;height:100%!important}</style></noscript>
 </head>
@@ -311,7 +345,7 @@
 <a class="skip" href="#main">Zum Inhalt springen</a>
 
 <div class="progress" aria-hidden="true"><span id="bar"></span></div>
-<div class="draft">Entwurf · Variante B „Geordneter Schritt“ · nicht veröffentlicht <span>— Arbeitsstand 07.12.2026</span></div>
+<div class="draft"><span class="d-long">Entwurf · Variante B „Geordneter Schritt“ · Vorschau für www.verein-der-unternehmer.de</span><span class="d-short">Entwurf · Vorschau www.verein-der-unternehmer.de</span> <span class="d-date">— Arbeitsstand 07.12.2026</span></div>
 
 <div class="variants">
   <div class="wrap">
@@ -446,10 +480,10 @@
         <p>Ein Betrieb gerät selten aus einem Grund unter Druck. Typische Anlässe für ein Erstgespräch:</p>
       </div>
       <div class="cases">
-        <div class="case reveal"><div class="idx">01</div><h3>Wirtschaftlicher Druck</h3><p>Aufträge fallen weg, Zahlungen bleiben aus, die Marge wird dünner.</p></div>
-        <div class="case reveal" style="--d:.08s"><div class="idx">02</div><h3>Blockierte Entscheidungen</h3><p>Ein Konflikt lähmt den Betrieb, mehrere Wege liegen offen, keiner wird gewählt.</p></div>
-        <div class="case reveal" style="--d:.16s"><div class="idx">03</div><h3>Führung und Ausfall</h3><p>Eine Schlüsselperson fällt plötzlich aus – fachlich, gesundheitlich, menschlich.</p></div>
-        <div class="case reveal" style="--d:.24s"><div class="idx">04</div><h3>Übergabe unter Druck</h3><p>Nachfolge oder Übergabe stocken, und die Zeit arbeitet gegen die Beteiligten.</p></div>
+        <div class="case reveal"><div class="idx">01</div><h3>Wirtschaftlicher Druck</h3><p class="lead-line">Aufträge fallen weg, Zahlungen bleiben aus, die Marge wird dünner.</p><ul class="causes"><li>Ein Großkunde oder zwei Aufträge brechen innerhalb von Wochen weg.</li><li>Offene Forderungen bleiben liegen, Mahnungen laufen ins Leere.</li><li>Lieferanten liefern nur noch gegen Vorkasse, die Bank fragt nach Sicherheiten.</li></ul><details class="more"><summary>Was im Erstgespräch geklärt wird</summary><div class="det"><ul><li>Was in den nächsten vier Wochen zwingend bezahlt werden muss – und was nicht.</li><li>Welche Forderungen sich kurzfristig einholen lassen und wer sie anspricht.</li><li>Welche Posten mit Lieferanten, Vermieter oder Bank verhandelbar sind.</li><li>Welche gesetzlichen Pflichten jetzt gelten – etwa die Insolvenzantragspflicht.</li></ul><p class="edge">Keine Rechts- oder Insolvenzberatung: Bei Fristen oder drohender Zahlungsunfähigkeit verweisen wir sofort an IHK, Rechtsanwalt oder Steuerberater.</p></div></details></div>
+        <div class="case reveal" style="--d:.08s"><div class="idx">02</div><h3>Blockierte Entscheidungen</h3><p class="lead-line">Ein Konflikt lähmt den Betrieb, mehrere Wege liegen offen, keiner wird gewählt.</p><ul class="causes"><li>Gesellschafter streiten über Investition, Standort oder Ausrichtung.</li><li>Zwei Führungskräfte blockieren sich, das Team wartet ab.</li><li>Eine Entscheidung wird seit Monaten vertagt, weil niemand sie tragen will.</li></ul><details class="more"><summary>Was im Erstgespräch geklärt wird</summary><div class="det"><ul><li>Welche eine Frage zuerst entschieden werden muss – und welche warten darf.</li><li>Wer entscheiden darf und wer nur mitreden will.</li><li>Was das Warten kostet: Aufträge, Personal, Substanz.</li><li>Moderation durch jemanden, der nicht im Betrieb steht.</li></ul><p class="edge">Keine Mediation und keine Rechtsberatung bei Gesellschafterstreit – wir benennen neutrale Fachleute, ohne Provision.</p></div></details></div>
+        <div class="case reveal" style="--d:.16s"><div class="idx">03</div><h3>Führung und Ausfall</h3><p class="lead-line">Eine Schlüsselperson fällt plötzlich aus – fachlich, gesundheitlich, menschlich.</p><ul class="causes"><li>Die rechte Hand kündigt, wird krank oder stirbt.</li><li>Wissen und Kundenbeziehungen hängen an einer einzigen Person.</li><li>Vertretung war nie geregelt: Zusagen, Termine, Zugänge liegen bei einem.</li></ul><details class="more"><summary>Was im Erstgespräch geklärt wird</summary><div class="det"><ul><li>Welche Aufgaben in den nächsten acht Wochen nicht liegen bleiben dürfen.</li><li>Wer intern vertreten kann – und wo Qualifikation fehlt.</li><li>Was vorübergehend ausgesetzt wird, ohne Schaden anzurichten.</li><li>Welche externen Optionen es gibt – neutral benannt, ohne Vermittlungsprovision.</li></ul><p class="edge">Wir vermitteln keine Mitarbeiter und beraten nicht arbeitsrechtlich.</p></div></details></div>
+        <div class="case reveal" style="--d:.24s"><div class="idx">04</div><h3>Übergabe unter Druck</h3><p class="lead-line">Nachfolge oder Übergabe stocken, und die Zeit arbeitet gegen die Beteiligten.</p><ul class="causes"><li>Die Übergabe in der Familie scheitert oder wird nicht angesprochen.</li><li>Ein Verkauf muss schnell gehen: Gesundheit, Trennung, Erbfall.</li><li>Ein Kaufinteressent drängt, die Bewertung ist unklar.</li></ul><details class="more"><summary>Was im Erstgespräch geklärt wird</summary><div class="det"><ul><li>Welcher Zeitrahmen realistisch ist – und welcher nicht.</li><li>Welche Zahlen und Unterlagen ein Interessent zuerst sehen will.</li><li>Wer im Betrieb wann informiert wird: Reihenfolge und Diskretion.</li><li>Welche Fachleute es braucht – Bewertung, Steuern, Vertrag, Notar.</li></ul><p class="edge">Keine Unternehmensbewertung, keine rechtliche oder steuerliche Beratung.</p></div></details></div>
       </div>
     </div>
   </section>
@@ -535,7 +569,7 @@
       </div>
       <p class="foot-note">
         Gestaltungsentwurf auf Basis der CI-Richtung B „Geordneter Schritt“ – Grundfarbe #1D2D29, Fläche #F5F4EC, Akzent #62754C.
-        Name „Verein der Unternehmer“ für diesen Entwurf gesetzt; markenrechtlich nicht geprüft, keine Domain registriert. Testseite, kein Livegang.
+        Name „Verein der Unternehmer“ für diesen Entwurf gesetzt, markenrechtlich nicht geprüft. Die Adresse www.verein-der-unternehmer.de ist für diese Vorschau angenommen – nicht registriert. Kein Livegang.
       </p>
     </div>
   </div>
