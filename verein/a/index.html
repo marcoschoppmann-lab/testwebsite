@@ -65,7 +65,9 @@
   .btn.ghost{background:transparent;color:var(--ink)}
   .btn.ghost:hover{background:var(--paper-2)}
   .btn.small{padding:10px 17px;font-size:14.5px}
+  nav.main a.btn{color:#fff;border-bottom:none}
   .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:var(--r);padding:9px 12px;font:inherit;font-size:14px;cursor:pointer}
+  nav.main a:hover{color:#fff}
   @media(max-width:860px){
     nav.main{position:fixed;inset:76px 0 auto 0;background:var(--paper);border-bottom:1px solid var(--line);
       flex-direction:column;align-items:flex-start;gap:0;padding:6px 20px 18px;display:none}
@@ -166,6 +168,12 @@
   .variants a[aria-current]{color:var(--ink);font-weight:700;border-bottom-color:var(--accent)}
 
   @media(max-width:520px){.brand .name{font-size:15px}.brand .name small{font-size:9.5px;letter-spacing:.1em}.bar{height:70px}nav.main{top:70px}}
+  @media(max-width:640px){
+    .brand .name{font-size:15px;white-space:nowrap}
+    .brand .name small{display:none}
+    .draft{font-size:10px;letter-spacing:.07em;line-height:1.5;padding:8px 12px}
+    .draft span{font-size:10px}
+  }
 </style>
 </head>
 <body>
