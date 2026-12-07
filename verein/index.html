@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Verein der Unternehmer – zwei Entwurfsrichtungen für die Startseite</title>
+<title>Verein der Unternehmer – drei Entwurfsrichtungen für die Startseite</title>
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://www.verein-der-unternehmer.de/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Verein der Unternehmer">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://www.verein-der-unternehmer.de/">
-<meta property="og:title" content="Verein der Unternehmer – zwei Entwurfsrichtungen für die Startseite">
-<meta property="og:description" content="Zwei visuelle Richtungen für die Startseite des Vereins der Unternehmer.">
+<meta property="og:title" content="Verein der Unternehmer – drei Entwurfsrichtungen für die Startseite">
+<meta property="og:description" content="Drei visuelle Richtungen für die Startseite des Vereins der Unternehmer.">
 <meta name="theme-color" content="#172632">
 <style>
   :root{--ink:#172632;--paper:#f3f4f2;--line:#d5d8d3;--muted:#6d7d88;--accent:#a35d3e}
@@ -24,16 +24,16 @@
   .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 18px}
   h1{font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.08;letter-spacing:-.025em;margin:0 0 18px}
   .lead{color:var(--muted);max-width:36em;margin:0 0 12px}
-  .cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:44px 0 20px}
-  @media(max-width:760px){.cards{grid-template-columns:1fr}}
-  a.card{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);padding:26px;transition:transform .14s ease,border-color .14s ease}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:44px 0 20px}
+  @media(max-width:940px){.cards{grid-template-columns:1fr}}
+  a.card{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);padding:26px;transition:transform .14s ease,border-color .14s ease}
   a.card:hover{transform:translateY(-2px);border-color:var(--ink)}
   .card .tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
   .card h2{font-size:1.32rem;margin:0 0 10px;letter-spacing:-.01em}
   .card p{margin:0 0 16px;color:var(--muted);font-size:15.5px}
   .swatches{display:flex;gap:6px;margin:0 0 18px}
   .sw{width:26px;height:26px;border:1px solid rgba(0,0,0,.08)}
-  .more{font-weight:600;font-size:15px}
+  .more{font-weight:600;font-size:15px;margin-top:auto}
   .more::after{content:" →"}
   .note{border-top:1px solid var(--line);margin-top:44px;padding:26px 0 60px;font-size:14px;color:var(--muted);max-width:46em}
   .note strong{color:var(--ink)}
@@ -48,8 +48,8 @@
 <div class="wrap">
   <header>
     <p class="eyebrow">Verein der Unternehmer · Startseite</p>
-    <h1>Zwei Entwurfsrichtungen im Vergleich</h1>
-    <p class="lead">Gleiche Inhalte, gleiche Sprache, zwei visuelle Richtungen aus dem CI-Leitfaden. Beide Seiten sind klickbar, mit echter Typografie und echten Abständen – kein Bild, sondern ein Prototyp.</p>
+    <h1>Drei Entwurfsrichtungen im Vergleich</h1>
+    <p class="lead">Gleiche Inhalte, gleiche Sprache, drei visuelle Richtungen aus dem CI-Leitfaden. Alle Seiten sind klickbar, mit echter Typografie und echten Abständen – kein Bild, sondern ein Prototyp.</p>
     <p class="lead">Ansehen, laut vorlesen, auf dem Telefon öffnen. Danach fällt die Entscheidung leichter als über Beschreibungen.</p>
   </header>
 
@@ -77,10 +77,22 @@
       <p>Kompakte Stufe, Serif-Überschriften, wärmeres Papier. Wirkt wie ein Wegweiser: ein Schritt nach dem anderen. Mit Bewegung – Lagebild-Panel, mitlaufender Ablauf, gezeichnete Zeitleiste.</p>
       <span class="more">Variante B öffnen</span>
     </a>
+
+    <a class="card" href="./c/">
+      <p class="tag">Richtung C · zum Prüfen der Namenslage</p>
+      <h2>Aushang</h2>
+      <div class="swatches">
+        <span class="sw" style="background:#101619"></span>
+        <span class="sw" style="background:#fbfbf8"></span>
+        <span class="sw" style="background:#b8412a"></span>
+      </div>
+      <p>Gesetzt wie ein Aushang am schwarzen Brett: feine Linien, Mono-Beschriftung, ein Stempel „in Gründung“. Nüchterner Ton, klare Abgrenzung – gebaut für den Aushang im Betrieb.</p>
+      <span class="more">Variante C öffnen</span>
+    </a>
   </div>
 
   <p class="note">
-    <strong>Was hier bewusst fehlt:</strong> Impressum, Datenschutzerklärung, Terminkalender und ein echter Kontaktweg. Die Buttons sind E-Mail-Links auf Platzhalteradressen. Beide Seiten tragen <em>noindex</em> und einen Entwurfsbalken. Erst nach der Entscheidung über Name, Rechte an Logo und Website sowie die verantwortliche Person für Anfragen wird daraus ein Livegang.
+    <strong>Was hier bewusst fehlt:</strong> Impressum, Datenschutzerklärung, Terminkalender und ein echter Kontaktweg. Die Buttons sind E-Mail-Links auf Platzhalteradressen. Alle Seiten tragen <em>noindex</em> und einen Entwurfsbalken. Erst nach der Entscheidung über Name, Rechte an Logo und Website sowie die verantwortliche Person für Anfragen wird daraus ein Livegang.
   </p>
 </div>
 </body>
