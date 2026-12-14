@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wandel im Mittelstand – Entwurf</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Entwurf: vertrauliches, unentgeltliches Erstgespräch für Inhaber kleiner und mittlerer Betriebe in München und Umland.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.draft{background:#111;color:#eee;font-family:ui-monospace,Menlo,monospace;font-size:11px;
+  letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;display:flex;justify-content:space-between;
+  gap:12px;flex-wrap:wrap}
+.draft span:last-child{opacity:.6}
+.variants{font-size:12px;border-bottom:1px solid rgba(0,0,0,.12)}
+.variants .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;min-height:38px}
+.variants span{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.55}
+.variants a{text-decoration:none;opacity:.75;padding:3px 0;border-bottom:1px solid transparent}
+.variants a:hover{opacity:1;border-bottom-color:currentColor}
+.variants a[aria-current]{opacity:1;font-weight:700;border-bottom-color:currentColor}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 22px;border:1px solid currentColor}
+
+.stamp{position:fixed;top:104px;right:18px;z-index:200;pointer-events:none;transform:rotate(-6deg);
+  border:2px solid currentColor;outline:1px solid currentColor;outline-offset:3px;border-radius:3px;
+  padding:7px 11px 8px;width:168px;color:#8c2c20;background:rgba(255,255,255,.85);
+  font-family:ui-monospace,Menlo,monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.stamp .kopf{display:block;font-size:8px;letter-spacing:.18em;opacity:.75;margin-bottom:3px}
+.stamp .name2{display:block;text-transform:none;font-weight:700;font-size:11px;margin-bottom:5px}
+.stamp .zeile{display:flex;justify-content:space-between;gap:8px;margin-top:4px}
+.stamp .zeile b{font-size:11px}
+.stamp .balken{display:block;height:2px;background:rgba(140,44,32,.2);margin-top:2px}
+.stamp .balken i{display:block;height:2px;background:currentColor}
+@media(max-width:760px){.stamp{top:auto;bottom:10px;right:8px;width:132px;font-size:8px;
+  transform:rotate(-4deg) scale(.94);transform-origin:100% 100%}}
+:root{--ink:#1c2420;--ink2:#4c5a52;--paper:#fbfaf6;--line:#dfe0d6;--sage:#5f7d68;--sand:#efe9db}
+body{background:var(--paper);color:var(--ink);font-family:Inter,'Helvetica Neue',system-ui,sans-serif;font-size:16.5px;line-height:1.64}
+.hero{position:relative;overflow:hidden;padding:clamp(36px,5vw,66px) 0 clamp(20px,3vw,34px)}
+.hero .w{position:absolute;right:-30px;top:-70px;font-family:'Iowan Old Style',Palatino,Georgia,serif;
+  font-size:clamp(240px,32vw,430px);line-height:.8;color:var(--sand);z-index:0;user-select:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(24px,4vw,56px);align-items:end}
+.hero .lab{font-family:ui-monospace,Menlo,monospace;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);margin:0 0 12px}
+h1{font-family:'Iowan Old Style',Palatino,Georgia,serif;font-weight:400;font-size:clamp(2.2rem,4.6vw,3.5rem);line-height:1.06;margin:0 0 16px;letter-spacing:-.02em}
+h1 em{font-style:italic;color:var(--sage)}
+.hero .lead{margin:0;max-width:34em;color:var(--ink2)}
+.hero .kasten{border-left:2px solid var(--sage);padding-left:16px;font-size:14.2px;color:var(--ink2)}
+.hero .kasten b{display:block;color:var(--ink);font-size:14.5px;margin-bottom:6px}
+.wandel{display:grid;grid-template-columns:1fr auto 1fr;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:clamp(28px,4vw,44px)}
+.wandel .seite{padding:20px 22px}
+.wandel .seite h3{font-family:ui-monospace,Menlo,monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin:0 0 8px}
+.wandel .seite p{margin:0;font-size:14.6px;color:var(--ink2)}
+.wandel .pfeil{display:flex;align-items:center;justify-content:center;padding:0 12px;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.lagen{padding:clamp(36px,5vw,66px) 0}
+h2.sec{font-family:'Iowan Old Style',Palatino,Georgia,serif;font-weight:400;font-size:clamp(1.5rem,2.7vw,2.1rem);margin:0 0 6px}
+.sub{color:var(--ink2);font-size:14.6px;margin:0 0 24px}
+.karten{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line)}
+.karte{background:var(--paper);padding:22px 20px}
+.karte b{display:block;font-size:1rem;margin-bottom:8px}
+.karte p{margin:0;font-size:14.3px;color:var(--ink2)}
+.karte i{display:block;font-family:ui-monospace,Menlo,monospace;font-size:10px;letter-spacing:.16em;color:var(--sage);font-style:normal;margin-bottom:10px}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,50px);padding:clamp(32px,4vw,54px) 0;border-top:1px solid var(--line)}
+.zwei h3{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2);margin:0 0 12px}
+.zwei ul{list-style:none;margin:0;padding:0}
+.zwei li{font-size:14.8px;padding:9px 0 9px 20px;border-bottom:1px solid var(--line);position:relative}
+.zwei li:last-child{border-bottom:0}
+.zwei .tun li::before{content:"+";position:absolute;left:2px;color:var(--sage);font-weight:700}
+.zwei .nicht li::before{content:"–";position:absolute;left:2px;color:#a8a297}
+.zitat{padding:clamp(30px,4vw,52px) 0;border-top:1px solid var(--line);font-family:'Iowan Old Style',Palatino,Georgia,serif;font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.45;font-style:italic;color:#33413a;max-width:26em}
+.kontakt{background:var(--sage);color:#f4f7f2;padding:clamp(30px,4vw,48px) 0}
+.kontakt .wrap{display:flex;gap:26px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.kontakt h2{margin:0 0 6px;font-family:'Iowan Old Style',Palatino,Georgia,serif;font-weight:400;font-size:clamp(1.3rem,2.3vw,1.8rem)}
+.kontakt p{margin:0;font-size:14.3px;color:#dfe8df}
+.kontakt a.mail{background:#f4f7f2;color:#1c2420;padding:12px 18px;text-decoration:none;font-weight:600;font-size:14.5px}
+footer{padding:18px 0;font-size:12px;color:#7c8781}
+@media(max-width:900px){.hero .wrap,.karten,.zwei{grid-template-columns:1fr}.wandel{grid-template-columns:1fr}
+ .wandel .pfeil{border-left:0;border-right:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px}}
+</style>
+<style id="pstamp-css">
+.pstamp{position:fixed;top:170px;right:18px;z-index:300;pointer-events:none;transform:rotate(-6deg);
+  border:2px solid #8c2c20;outline:1px solid #8c2c20;outline-offset:3px;border-radius:3px;
+  padding:7px 11px 8px;width:168px;background:rgba(255,255,255,.86);color:#8c2c20;
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:9px;line-height:1.4;
+  letter-spacing:.08em;text-transform:uppercase}
+.pstamp .k{display:block;font-size:8px;letter-spacing:.18em;opacity:.75;margin-bottom:3px}
+.pstamp .n{display:block;text-transform:none;font-weight:700;font-size:11px;letter-spacing:.01em;margin-bottom:5px}
+.pstamp .r{display:flex;justify-content:space-between;gap:8px;margin-top:4px}
+.pstamp .r b{font-size:11px}
+.pstamp .b{display:block;height:2px;background:rgba(140,44,32,.2);margin-top:2px}
+.pstamp .b i{display:block;height:2px;background:#8c2c20}
+@media(max-width:760px){.pstamp{top:auto;bottom:10px;right:8px;width:132px;font-size:8px;
+  transform:rotate(-4deg) scale(.94);transform-origin:100% 100%}}
+</style></head>
+<body>
+<div class="pstamp" role="note" aria-label="Prüfstempel: Griffigkeit 5 von 10, Verfügbarkeit 8 von 10"><span class="k">Prüfstempel</span><span class="n">Wandel im Mittelstand</span><span class="r"><span>Griffigkeit</span><b>5/10</b></span><span class="b"><i style="width:50%"></i></span><span class="r"><span>Verfügbarkeit</span><b>8/10</b></span><span class="b"><i style="width:80%"></i></span></div>
+<div class="draft"><span>Entwurf · Wandel-Bogen · Wandel im Mittelstand</span><span>Arbeitsstand 14.12.2026 · nicht veröffentlicht</span></div>
+<div class="variants"><div class="wrap"><span>Entwürfe</span>
+<a href="./unternehmer-packen-an/">Packen an</a>
+<a href="./werkraum-mittelstand/">Werkraum</a>
+<a href="./verein-fuer-unternehmer/">Verein für Unternehmer</a>
+<a href="./unternehmerwerk-mittelstand/">Unternehmerwerk</a>
+<a href="./verein-der-unternehmer/">Verein der Unternehmer</a>
+<a href="./unternehmerverein/">UnternehmerVerein</a>
+<a href="./wandel-im-mittelstand/" aria-current=page>Wandel im Mittelstand</a>
+<a href="../">Übersicht</a></div></div>
+
+<header class="hero">
+<div class="w">W</div>
+<div class="wrap">
+<div>
+<p class="lab">Verein in Gründung · München und Umland</p>
+<h1>Wandel beginnt <em>mit einem Gespräch.</em></h1>
+<p class="lead">Wenn sich im Betrieb etwas verschiebt – Aufträge, Personen, Zahlen oder die Übergabe –, kommt ein erfahrener Inhaber zu einem vertraulichen Erstgespräch. Unentgeltlich, ohne Mitgliedschaft.</p>
+</div>
+<div class="kasten"><b>Worum es geht</b>
+Wandel heißt hier nicht Strategiepapier. Es heißt: Aufträge, Personen, Zahlen oder die Übergabe verschieben sich, und niemand im Betrieb hat einen Ort dafür.</div>
+</div></header>
+
+<div class="wandel">
+<div class="seite"><h3>Heute</h3><p>Die Lage ist ungeordnet, das Tagesgeschäft hat Vorrang, und das Gespräch darüber findet nicht statt.</p></div>
+<div class="pfeil"><svg width="54" height="14" viewBox="0 0 54 14" aria-hidden="true"><line x1="0" y1="7" x2="46" y2="7" stroke="#5f7d68" stroke-width="1.4"/><path d="M40 2l6 5-6 5" fill="none" stroke="#5f7d68" stroke-width="1.4"/></svg></div>
+<div class="seite"><h3>Nach dem Erstgespräch</h3><p>Die Lage ist sortiert, ein nächster Schritt ist benannt, und Sie wissen, wer zuständig ist.</p></div>
+</div>
+
+<section class="lagen"><div class="wrap">
+<h2 class="sec">Drei Lagen, in denen Wandel anfängt</h2>
+<p class="sub">Immer dieselbe Frage: Was ist jetzt zuerst dran?</p>
+<div class="karten">
+<div class="karte"><i>01</i><b>Der Betrieb trägt nicht mehr wie bisher</b><p>Aufträge brechen weg oder wachsen schneller als die Mannschaft. Die Zahlen stimmen, das Gefühl nicht.</p></div>
+<div class="karte"><i>02</i><b>Eine Person fällt weg</b><p>Inhaber, Meister oder Buchhaltung: Ausfall, Krankheit, Kündigung. Wissen und Entscheidungen hängen an einer Stelle.</p></div>
+<div class="karte"><i>03</i><b>Die Übergabe steht an</b><p>Nachfolge, Verkauf, Stilllegung. Die Frage ist nicht nur der Preis, sondern was mit dem Betrieb und den Leuten passiert.</p></div>
+</div></div></section>
+
+<div class="wrap"><div class="zwei">
+<div class="tun"><h3>Was wir tun</h3><ul>
+<li>Zu einem Termin in den Betrieb kommen, ohne Unterlagenzwang.</li>
+<li>Zuhören, nachfragen, die Lage in wenigen Sätzen sortieren.</li>
+<li>Einen nächsten Schritt benennen, der diese Woche machbar ist.</li>
+<li>Zuständige Stellen beim Namen nennen, wenn Fachliches dazugehört.</li>
+</ul></div>
+<div class="nicht"><h3>Was wir nicht tun</h3><ul>
+<li>Keine Rechts-, Steuer- oder Insolvenzberatung.</li>
+<li>Keine Dauerbegleitung, kein Projektvertrag.</li>
+<li>Keine Empfehlung einzelner Anbieter, auch nicht aus dem Netzwerk.</li>
+<li>Keine Rechnung, keine Provision, keine Mitgliedschaft.</li>
+</ul></div>
+</div></div>
+
+<div class="wrap"><p class="zitat">„Wandel ist kein Zustand, den man ausruft. Er ist eine Reihe von Entscheidungen, die jemand treffen muss – am besten mit einem Gegenüber, das den Betrieb kennt."</p></div>
+
+<div class="kontakt"><div class="wrap">
+<div><h2>Ein Termin genügt für den Anfang.</h2><p>Zwei Sätze zu Ihrem Anliegen, Antwort innerhalb von zwei Werktagen.</p></div>
+<a class="mail" href="mailto:erstgespraech@wandel-im-mittelstand.de?subject=Erstgespr%C3%A4ch">erstgespraech@wandel-im-mittelstand.de</a>
+</div></div>
+<footer><div class="wrap">Wandel im Mittelstand · Entwurf, kein eingetragener Verein · Impressum und Datenschutz sind Platzhalter</div></footer>
+</body>
+</html>
