@@ -362,8 +362,34 @@
 </style>
 <noscript><style>.reveal,.reveal-x{opacity:1!important;transform:none!important}.tl-line{width:100%!important;height:100%!important}</style></noscript>
 <style>.pagebg img{animation:none;opacity:1;transform:none}</style>
+<style id="stamp-style">
+.stamp{position:fixed;top:200px;right:22px;z-index:140;pointer-events:none;
+  transform:rotate(-6deg);transform-origin:100% 0;
+  border:2px solid rgba(140,44,32,.55);outline:1px solid rgba(140,44,32,.3);outline-offset:3px;
+  border-radius:3px;padding:8px 12px 9px;background:rgba(245,244,236,.78);
+  color:#8c2c20;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:10px;line-height:1.45;letter-spacing:.07em;text-transform:uppercase;
+  width:172px;opacity:.94}
+.stamp .kopf{display:block;font-size:8px;letter-spacing:.18em;opacity:.8;margin:0 0 4px}
+.stamp .name{display:block;font-size:11.5px;line-height:1.25;letter-spacing:.02em;
+  text-transform:none;font-weight:600;margin:0 0 1px}
+.stamp .art{display:block;font-size:7.5px;letter-spacing:.16em;margin:0 0 6px;padding:0 0 5px;
+  border-bottom:1px dashed rgba(140,44,32,.4);opacity:.75}
+.stamp .zeile{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.stamp .zeile span{font-size:9px;letter-spacing:.06em}
+.stamp .zeile b{font-size:12px;letter-spacing:.02em}
+.stamp .balken{height:2px;margin:3px 0 5px;background:rgba(140,44,32,.18)}
+.stamp .balken i{display:block;height:2px;background:rgba(140,44,32,.75)}
+@media(max-width:760px){
+  .stamp{top:auto;bottom:8px;right:6px;width:128px;padding:5px 8px 6px;background:rgba(245,244,236,.9);
+    transform:rotate(-4deg) scale(.9);transform-origin:100% 100%;font-size:8.5px}
+  .stamp .name{font-size:10px}
+  .stamp .zeile b{font-size:10.5px}
+}
+</style>
 </head>
 <body>
+<div class="stamp" role="note" aria-label="Prüfstempel Name: Inhaberhilfe, Griffigkeit 7 von 10, Verfügbarkeit 9 von 10"><span class="kopf">Prüfstempel</span><span class="name">Inhaberhilfe</span><span class="art">Namensprobe</span><span class="zeile"><span>Griffigkeit</span><b>7/10</b></span><span class="balken"><i style="width:70%"></i></span><span class="zeile"><span>Verfügbarkeit</span><b>9/10</b></span><span class="balken"><i style="width:90%"></i></span></div>
 <div class="pagebg" aria-hidden="true">
   <picture>
     <source srcset="img/hintergrund.webp" type="image/webp">
