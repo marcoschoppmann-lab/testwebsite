@@ -64,10 +64,17 @@ footer{padding:20px 0;font-size:12px;font-family:system-ui,sans-serif;color:#6d6
 <style id="traeger-css">
 #traeger{overflow-x:clip}
 #traeger *{box-sizing:border-box}
-#traeger .tg{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,52px);align-items:start}
-#traeger .tg>div:last-child{border-left:1px solid rgba(0,0,0,.14);padding-left:clamp(18px,2.4vw,30px)}
+#traeger .tg{display:grid;grid-template-columns:300px 1fr;gap:clamp(24px,4vw,54px);align-items:start}
+#traeger .tg img{display:block;width:100%;height:auto;border-radius:2px;background:#141a18}
+#traeger .cap{margin:10px 0 0;font:11px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.14em;text-transform:uppercase;color:#6d6a5f}
+#traeger .laut{margin:0 0 14px;font-size:1.16rem;line-height:1.55;color:#1b2320}
+#traeger p.txt{margin:0 0 13px;font-size:15px;line-height:1.68;color:#3f4a46}
+#traeger .ehren{margin:22px 0 0;padding:18px 20px;border:1px solid rgba(0,0,0,.14);border-radius:2px;background:rgba(255,255,255,.45)}
+#traeger .ehren p{margin:0 0 8px;font-size:14.5px;line-height:1.62;color:#3f4a46}
+#traeger .ehren p:last-child{margin:0}
+#traeger .klein{margin:16px 0 0;font-size:13px;line-height:1.6;color:#6d6a5f}
 @media(max-width:860px){#traeger .tg{grid-template-columns:1fr}
- #traeger .tg>div:last-child{border-left:0;padding-left:0;padding-top:20px;border-top:1px solid rgba(0,0,0,.14)}}
+ #traeger figure{max-width:250px}}
 </style><style id="pstamp-css">
 .pstamp{position:fixed;top:170px;right:18px;z-index:300;pointer-events:none;transform:rotate(-6deg);
   border:2px solid #8c2c20;outline:1px solid #8c2c20;outline-offset:3px;border-radius:3px;
@@ -134,19 +141,22 @@ footer{padding:20px 0;font-size:12px;font-family:system-ui,sans-serif;color:#6d6
 <section id="traeger" style="padding:clamp(38px,5vw,68px) 0;border-top:1px solid rgba(0,0,0,.14)">
 <div style="box-sizing:border-box;width:100%;max-width:1140px;margin:0 auto;padding:0 28px">
 <p style="margin:0 0 6px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#6d6a5f">Träger des Vereins</p>
-<h2 style="margin:0 0 24px;font-size:clamp(1.4rem,2.6vw,1.95rem);line-height:1.2;font-weight:400;color:#1b2320">Wer den Verein trägt</h2>
+<h2 style="margin:0 0 24px;font-size:clamp(1.4rem,2.6vw,1.95rem);line-height:1.2;font-weight:400;color:#1b2320">Ich habe selbst vor dieser Frage gesessen.</h2>
 <div class="tg">
+<figure style="margin:0">
+<img src="img/portrait.jpg" alt="Marco Schoppmann, Vorstandsvorsitzender des Vereins" width="760" height="950">
+<p class="cap">Marco Schoppmann<br>Vorstandsvorsitzender</p>
+</figure>
 <div>
-<p style="margin:0 0 4px;font-size:1.12rem;font-weight:700;color:#1b2320">Marco Schoppmann</p>
-<p style="margin:0 0 14px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#8a5a2b">Vorstandsvorsitzender</p>
-<p style="margin:0 0 12px;font-size:15px;line-height:1.66;color:#3f4a46">Dipl.-Ing., seit 2014 in der technischen Entwicklung, ab 2021 als Geschäftsführer eines Münchner Entwicklungsdienstleisters: von rund 40 auf zeitweise über 100 Mitarbeitende, rund 15 Millionen Euro Umsatz, durch Dieselgate, Corona und die Automobilkrise. Seit 2019 Lehrauftrag „Ganzheitliche Produktentwicklung“ an der Hochschule München, seit 2013 bildet er angehende Teamleiter aus.</p>
-<p style="margin:0;font-size:15px;line-height:1.66;color:#3f4a46">Er führt nicht jedes Erstgespräch selbst. Er ordnet zu, welcher Spezialist aus dem Netzwerk zu einem Fall passt, und steht dafür gerade, dass niemand mit Verkaufsinteresse am Tisch sitzt.</p>
+<p class="laut">Ich heiße Marco Schoppmann. Mein Berufsleben habe ich in der technischen Entwicklung verbracht, die letzten fünf Jahre als Geschäftsführer eines Münchner Entwicklungsdienstleisters — mit Verantwortung für über hundert Mitarbeitende, für Umsatz, für Löhne.</p>
+<p class="txt">Dieselgate, Corona, die Automobilkrise: Ich habe diese Jahre nicht von außen begleitet, sondern von innen durchgestanden, mit der Frage im Kopf, wie es am Montag weitergeht. Was ich dabei gelernt habe: In schwierigen Lagen fehlt selten der Rat von außen. Es fehlt jemand, der zuhört, der die eigene Lage einmal in Ruhe ansieht und der ehrlich sagt, was er denkt — ohne etwas zu verkaufen.</p>
+<p class="txt">Seit 2013 bilde ich Führungskräfte aus, einige Jahre habe ich an der Hochschule München gelehrt. Dort habe ich immer wieder gesehen, was passiert, wenn jemand zum ersten Mal laut aussprechen darf, was ihn bedrückt: Die Lage wird kleiner, der nächste Schritt sichtbar.</p>
+<p class="txt">Diesen Verein habe ich mit auf den Weg gebracht, weil ich diese Erfahrung nicht in einem Beratungsvertrag verstecken will. Wer zu uns kommt, spricht mit jemandem, der die Verantwortung selbst getragen hat.</p>
+<div class="ehren">
+<p><strong>Der Ehrenrat der Gründungsmitglieder</strong> genehmigt die Ehrenamtsvereinbarung jedes Beraters und muss Ausgaben über 1.000 Euro zustimmen. Ihm gehören die Gründungsmitglieder an, die den Verein von der ersten Stunde tragen.</p>
+<p>Wer im Einzelfall zu Ihnen kommt, hängt davon ab, worum es geht: Spezialisten aus unserem Vereinsnetzwerk, je nach Branche und Lage.</p>
 </div>
-<div>
-<p style="margin:0 0 4px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#6d6a5f">Ehrenrat</p>
-<p style="margin:0 0 10px;font-size:1.05rem;font-weight:700;color:#1b2320">Der Ehrenrat der Gründungsmitglieder</p>
-<p style="margin:0 0 12px;font-size:15px;line-height:1.66;color:#3f4a46">Er genehmigt die Ehrenamtsvereinbarung jedes Beraters und muss Ausgaben über 1.000 Euro zustimmen. Ihm gehören die Gründungsmitglieder an.</p>
-<p style="margin:0;font-size:14px;line-height:1.6;color:#6d6a5f">Der Verein ist in Gründung: Vorstand und Ehrenrat sind benannt, die Eintragung steht aus.</p>
+<p class="klein">Dipl.-Ing.; bis September 2026 Geschäftsführer eines Münchner Entwicklungsdienstleisters; Lehrauftrag „Ganzheitliche Produktentwicklung“ an der Hochschule München, 2019 bis 2026. Der Verein ist in Gründung, die Eintragung steht aus.</p>
 </div>
 </div>
 </div>
