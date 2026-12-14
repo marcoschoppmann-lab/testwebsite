@@ -3,106 +3,132 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Verein der Unternehmer – Erstgespräch für Inhaber (Entwurf)</title>
-<meta name="description" content="Entwurf: vertrauliches, unentgeltliches Erstgespräch für Inhaber kleiner und mittlerer Betriebe in München und Umland.">
+<title>Verein der Unternehmer – Entwurf</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#16232e">
+<meta name="description" content="Entwurf: vertrauliches, unentgeltliches Erstgespräch für Inhaber kleiner und mittlerer Betriebe in München und Umland.">
 <style>
-.hero{padding:clamp(46px,6vw,84px) 0 clamp(30px,4vw,54px)}
-.hero .rail{display:grid;grid-template-columns:78px 1fr;gap:26px}
-.hero .mark{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--font-l);font-size:10px;
-  letter-spacing:.28em;text-transform:uppercase;color:var(--ink2);border-left:1px solid var(--line);padding-left:14px}
-.hero h1{font-size:clamp(2.2rem,4.6vw,3.6rem);line-height:1.06;font-weight:400}
-.hero h1 em{font-style:italic;color:var(--accent)}
-.hero .lead{margin:24px 0 26px}
-.hero .ctl{display:flex;gap:14px;flex-wrap:wrap}
-.band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper2)}
-.band .in{display:grid;grid-template-columns:repeat(3,1fr)}
-.band .it{padding:26px 24px;border-right:1px solid var(--line)}
-.band .it:last-child{border-right:0}
-.band h3{font-size:.78rem;font-family:var(--font-l);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
-.band p{font-size:14.6px;color:var(--ink2)}
-.band p.det{margin-top:10px;font-size:13px;color:#7a838a}
-h2.sec{font-size:clamp(1.6rem,2.8vw,2.3rem);font-weight:400;margin-bottom:22px}
-.steps{display:grid;gap:0;border-top:1px solid var(--line)}
-.step{display:grid;grid-template-columns:64px 1fr auto;gap:22px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.step b{font-family:var(--font-l);font-size:11px;letter-spacing:.16em;color:var(--accent)}
-.step h3{font-size:1.12rem;font-weight:400;margin-bottom:6px}
-.step p{font-size:15px;color:var(--ink2);max-width:56ch}
-.dark{background:var(--ink);color:#e9e5da}
-.dark h2{color:#fff;font-weight:400}
-.dark ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
-.dark li{color:#c6cdd3;padding-left:18px;position:relative}
-.dark li::before{content:"·";position:absolute;left:0;color:var(--accent2)}
-.kontakt{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,54px)}
-.kontakt .card{border:1px solid var(--line);padding:24px;background:#fff}
-footer.site{border-top:1px solid var(--line);padding:26px 0;font-size:12.5px;color:var(--ink2)}
-footer.site .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:900px){.hero .rail{grid-template-columns:1fr}.hero .mark{writing-mode:horizontal-tb;transform:none;
- border-left:0;border-bottom:1px solid var(--line);padding:0 0 8px}.band .in,.kontakt{grid-template-columns:1fr}
-.band .it{border-right:0;border-bottom:1px solid var(--line)}.step{grid-template-columns:40px 1fr}}
-
-:root{
-  --ink:#16232e; --ink-2:#4d5b66; --paper:#f7f5ef; --paper-2:#eceae1;
-  --line:#cfcabd; --accent:#1f4a5c; --accent-2:#a8763e;
-  --font-h:'Times New Roman',Georgia,serif; --font-b:Georgia,'Times New Roman',serif; --font-l:ui-monospace,SFMono-Regular,Menlo,monospace;
-}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-b);
-  font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+body{margin:0;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 28px}
-.draft{background:#111;color:#eee;font-family:var(--font-l);font-size:11px;letter-spacing:.12em;
-  text-transform:uppercase;padding:7px 14px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.draft{background:#111;color:#eee;font-family:ui-monospace,Menlo,monospace;font-size:11px;
+  letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;display:flex;justify-content:space-between;
+  gap:12px;flex-wrap:wrap}
 .draft span:last-child{opacity:.6}
-h1,h2,h3{font-family:var(--font-h);font-weight:700;letter-spacing:-.02em;margin:0}
-p{margin:0}
-.btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:2px;
-  background:var(--accent);color:#fff;border:1px solid var(--accent);transition:transform .15s ease,opacity .15s ease}
-.btn:hover{transform:translateY(-1px);opacity:.94}
-.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
-.eyebrow{font-family:var(--font-l);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
-section{padding:clamp(54px,7vw,96px) 0}
-.lead{font-size:clamp(1.05rem,1.6vw,1.24rem);line-height:1.6;color:var(--ink-2);max-width:36em}
-.stamp{position:fixed;top:56px;right:18px;z-index:200;pointer-events:none;transform:rotate(-6deg);
+.variants{font-size:12px;border-bottom:1px solid rgba(0,0,0,.12)}
+.variants .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center;min-height:38px}
+.variants span{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.55}
+.variants a{text-decoration:none;opacity:.75;padding:3px 0;border-bottom:1px solid transparent}
+.variants a:hover{opacity:1;border-bottom-color:currentColor}
+.variants a[aria-current]{opacity:1;font-weight:700;border-bottom-color:currentColor}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 22px;border:1px solid currentColor}
+
+.stamp{position:fixed;top:104px;right:18px;z-index:200;pointer-events:none;transform:rotate(-6deg);
   border:2px solid currentColor;outline:1px solid currentColor;outline-offset:3px;border-radius:3px;
-  padding:7px 11px 8px;width:168px;color:#8c2c20;background:rgba(255,255,255,.82);
-  font-family:var(--font-l);font-size:9px;letter-spacing:.08em;text-transform:uppercase;opacity:.95}
-.stamp .k{display:block;opacity:.75;font-size:8px;letter-spacing:.18em;margin-bottom:3px}
-.stamp .n{display:block;text-transform:none;font-weight:700;font-size:11px;letter-spacing:.01em;margin-bottom:5px}
-.stamp .r{display:flex;justify-content:space-between;gap:8px;margin-top:4px}
-.stamp .r b{font-size:11px}
-.stamp .bar{display:block;height:2px;background:rgba(140,44,32,.2);margin-top:2px}
-.stamp .bar i{display:block;height:2px;background:currentColor}
+  padding:7px 11px 8px;width:168px;color:#8c2c20;background:rgba(255,255,255,.85);
+  font-family:ui-monospace,Menlo,monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.stamp .kopf{display:block;font-size:8px;letter-spacing:.18em;opacity:.75;margin-bottom:3px}
+.stamp .name2{display:block;text-transform:none;font-weight:700;font-size:11px;margin-bottom:5px}
+.stamp .zeile{display:flex;justify-content:space-between;gap:8px;margin-top:4px}
+.stamp .zeile b{font-size:11px}
+.stamp .balken{display:block;height:2px;background:rgba(140,44,32,.2);margin-top:2px}
+.stamp .balken i{display:block;height:2px;background:currentColor}
 @media(max-width:760px){.stamp{top:auto;bottom:10px;right:8px;width:132px;font-size:8px;
   transform:rotate(-4deg) scale(.94);transform-origin:100% 100%}}
+:root{--ink:#17242e;--paper:#f7f5ef;--line:#d5cfc0;--accent:#8a5a2b}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;font-size:16.5px;line-height:1.66}
+.hero{padding:clamp(38px,5vw,68px) 0 30px;border-bottom:1px solid var(--line)}
+.hero .mark{font-family:ui-monospace,Menlo,monospace;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#6d6555}
+h1{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.14;margin:12px 0 14px;font-weight:400}
+h1 em{font-style:italic;color:var(--accent)}
+.lead{max-width:42em;color:#4d4a42}
+.layout{display:grid;grid-template-columns:210px 1fr;gap:clamp(26px,4vw,54px);padding:clamp(34px,5vw,60px) 0}
+nav.toc{position:sticky;top:26px;align-self:start;font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#6d6555}
+nav.toc a{display:block;padding:6px 0;text-decoration:none;border-bottom:1px solid var(--line)}
+main h2{font-size:1.35rem;font-weight:400;margin:0 0 8px;letter-spacing:.01em}
+main section{margin-bottom:38px;padding-bottom:30px;border-bottom:1px solid var(--line)}
+main p{margin:0 0 12px;max-width:40em}
+main p.first::first-letter{font-size:2.6rem;float:left;line-height:.9;padding:4px 8px 0 0;color:var(--accent)}
+.satzung{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;line-height:1.7;color:#4d4a42;border-left:2px solid var(--accent);padding-left:14px}
+.satzung b{color:var(--ink)}
+.zahlen{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:22px 0}
+.zahlen div{border-top:2px solid var(--ink);padding-top:8px}
+.zahlen b{display:block;font-size:1.5rem}
+.zahlen span{font-family:system-ui,sans-serif;font-size:12.5px;color:#6d6555}
+.kontakt{background:#17242e;color:#eef0ea;padding:clamp(34px,5vw,58px) 0}
+.kontakt h2{color:#fff;font-weight:400}
+.kontakt a.btn{border-color:#eef0ea;color:#eef0ea;margin-top:14px}
+footer{padding:20px 0;font-size:12px;font-family:system-ui,sans-serif;color:#6d6555}
+@media(max-width:880px){.layout{grid-template-columns:1fr}nav.toc{position:static}.zahlen{grid-template-columns:1fr}}
 </style>
-</head>
+<style id="pstamp-css">
+.pstamp{position:fixed;top:170px;right:18px;z-index:300;pointer-events:none;transform:rotate(-6deg);
+  border:2px solid #8c2c20;outline:1px solid #8c2c20;outline-offset:3px;border-radius:3px;
+  padding:7px 11px 8px;width:168px;background:rgba(255,255,255,.86);color:#8c2c20;
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:9px;line-height:1.4;
+  letter-spacing:.08em;text-transform:uppercase}
+.pstamp .k{display:block;font-size:8px;letter-spacing:.18em;opacity:.75;margin-bottom:3px}
+.pstamp .n{display:block;text-transform:none;font-weight:700;font-size:11px;letter-spacing:.01em;margin-bottom:5px}
+.pstamp .r{display:flex;justify-content:space-between;gap:8px;margin-top:4px}
+.pstamp .r b{font-size:11px}
+.pstamp .b{display:block;height:2px;background:rgba(140,44,32,.2);margin-top:2px}
+.pstamp .b i{display:block;height:2px;background:#8c2c20}
+@media(max-width:760px){.pstamp{top:auto;bottom:10px;right:8px;width:132px;font-size:8px;
+  transform:rotate(-4deg) scale(.94);transform-origin:100% 100%}}
+</style></head>
 <body>
-<div class="stamp" role="note" aria-label="Prüfstempel: Griffigkeit 4 von 10, Verfügbarkeit 5 von 10"><span class="k">Prüfstempel</span><span class="n">Verein der Unternehmer</span><span class="r"><span>Griffigkeit</span><b>4/10</b></span><span class="bar"><i style="width:40%"></i></span><span class="r"><span>Verfügbarkeit</span><b>5/10</b></span><span class="bar"><i style="width:50%"></i></span></div>
+<div class="pstamp" role="note" aria-label="Prüfstempel: Griffigkeit 4 von 10, Verfügbarkeit 5 von 10"><span class="k">Prüfstempel</span><span class="n">Verein der Unternehmer</span><span class="r"><span>Griffigkeit</span><b>4/10</b></span><span class="b"><i style="width:40%"></i></span><span class="r"><span>Verfügbarkeit</span><b>5/10</b></span><span class="b"><i style="width:50%"></i></span></div>
 <div class="draft"><span>Entwurf · Kontor · Verein der Unternehmer</span><span>Arbeitsstand 14.12.2026 · nicht veröffentlicht</span></div>
-<header class="hero"><div class="wrap"><div class="rail">
-<div class="mark">Erstgespräch · München und Umland</div>
-<div><p class="eyebrow" style="color:var(--accent2)">Kontor</p>
-<h1>Der Verein, <em>der zuhört.</em></h1>
+<div class="variants"><div class="wrap"><span>Entwürfe</span>
+<a href="./unternehmer-packen-an/">Unternehmer packen an</a>
+<a href="./werkraum-mittelstand/">Werkraum Mittelstand</a>
+<a href="./verein-fuer-unternehmer/">Verein für Unternehmer</a>
+<a href="./unternehmerwerk-mittelstand/">Unternehmerwerk</a>
+<a href="./verein-der-unternehmer/" aria-current=page>Verein der Unternehmer</a>
+<a href="./unternehmerverein/">UnternehmerVerein</a>
+<a href="../">Übersicht</a></div></div>
+
+<header class="hero"><div class="wrap">
+<p class="mark">Verein in Gründung · München und Umland</p>
+<h1>Der Verein,<br><em>der zuhört.</em></h1>
 <p class="lead">Ein Zusammenschluss erfahrener Inhaber, der vertrauliche Erstgespräche vermittelt: Lage sortieren, nächsten Schritt benennen, neutral weiterverweisen.</p>
-<div class="ctl"><a class="btn" href="mailto:erstgespraech@verein-der-unternehmer.de?subject=Erstgespr%C3%A4ch">Erstgespräch vereinbaren</a>
-<a class="btn ghost" href="mailto:rueckruf@verein-der-unternehmer.de?subject=R%C3%BCckruf">Rückruf anfragen</a></div></div>
-</div></div></header>
-<div class="band"><div class="wrap"><div class="in"><div class="it"><h3>Vertraulich</h3><p>Was im Gespräch besprochen wird, bleibt im Gespräch.</p><p class="det">Keine Namen in Referenzen, keine Weitergabe an Dritte. Notizen entstehen nur, wenn Sie es möchten.</p></div><div class="it"><h3>Unentgeltlich</h3><p>Kein Verkaufsgespräch, keine Rechnung.</p><p class="det">Kein Honorar und keine Vermittlungsprovision, auch dann nicht, wenn aus dem Gespräch ein Auftrag entsteht.</p></div><div class="it"><h3>Klar begrenzt</h3><p>Wir benennen den nächsten Schritt, auch wenn er außerhalb des Vereins liegt.</p><p class="det">Ein Gespräch, keine Dauerbegleitung. Keine Rechts-, Steuer- oder Insolvenzberatung.</p></div></div></div></div>
-<section><div class="wrap"><h2 class="sec">Drei Etappen, ein Termin</h2><div class="steps"><div class="step"><b>01</b><div><h3>Einordnen</h3><p>Wir hören zu und fragen nach, bis die Lage klar ist: was läuft, was drückt, was zuerst.</p></div></div><div class="step"><b>02</b><div><h3>Orientieren</h3><p>Wir benennen zwei oder drei Wege mit ihren Folgen und sagen, welchen wir für den nächsten halten.</p></div></div><div class="step"><b>03</b><div><h3>Weitergehen</h3><p>Sie entscheiden. Wenn eine Fachstelle zuständig ist, nennen wir sie beim Namen — ohne Empfehlung eines Anbieters.</p></div></div></div></div></section>
-<section class="dark"><div class="wrap"><h2>Wo unsere Hilfe endet</h2>
-<ul><li>Keine Rechts-, Steuer- oder Insolvenzberatung.</li><li>Keine Dauerbegleitung und kein Projektgeschäft.</li><li>Keine Empfehlung einzelner Anbieter, auch nicht aus dem Netzwerk.</li><li>Bei Fristen oder drohender Insolvenz verweisen wir sofort an die zuständige Stelle.</li></ul></div></section>
-<section><div class="wrap"><div class="kontakt"><div>
-<h2 class="sec" style="margin-bottom:12px">Ein Termin genügt für den Anfang.</h2>
-<p class="lead">Zwei Sätze zu Ihrem Anliegen genügen. Sie erhalten innerhalb von zwei Werktagen einen Terminvorschlag.</p>
-</div><div class="card"><p style="font-family:var(--font-l);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2)">Kontakt</p>
-<p style="margin-top:10px"><a href="mailto:erstgespraech@verein-der-unternehmer.de">erstgespraech@verein-der-unternehmer.de</a><br>
-<a href="mailto:rueckruf@verein-der-unternehmer.de">rueckruf@verein-der-unternehmer.de</a></p>
-<p style="margin-top:12px;font-size:13.5px;color:var(--ink2)">Bitte keine Geschäftsunterlagen im ersten Schritt.</p></div></div></div></section>
-<footer class="site"><div class="wrap row"><span>Verein der Unternehmer · Entwurf, kein eingetragener Verein</span>
-<span>Impressum und Datenschutz sind Platzhalter</span></div></footer>
+</div></header>
+
+<div class="wrap layout">
+<nav class="toc"><a href="#zweck">Zweck</a><a href="#ablauf">Ablauf</a><a href="#satzung">Satzung</a>
+<a href="#grenzen">Grenzen</a><a href="#kontakt">Kontakt</a></nav>
+<main>
+<section id="zweck"><h2>Zweck</h2>
+<p class="first">Der Verein führt Inhaber kleiner und mittlerer Betriebe mit erfahrenen Unternehmern zusammen, die ihre Verantwortung getragen haben. Er organisiert ein vertrauliches Erstgespräch, in dem die Lage sortiert und der nächste Schritt benannt wird. Die Hilfe ist unentgeltlich; eine Mitgliedschaft ist dafür nicht nötig.</p>
+<div class="zahlen"><div><b>1</b><span>Gespräch, keine Dauerbegleitung</span></div>
+<div><b>0 €</b><span>Honorar und Vermittlungsprovision</span></div>
+<div><b>2 Tage</b><span>bis zum Terminvorschlag</span></div></div>
+</section>
+<section id="ablauf"><h2>Ablauf</h2>
+<p><b>Einordnen.</b> Wir hören zu und fragen nach, bis die Lage klar ist: was läuft, was drückt, was zuerst.</p>
+<p><b>Orientieren.</b> Wir benennen zwei oder drei Wege mit ihren Folgen und sagen, welchen wir für den nächsten halten.</p>
+<p><b>Weitergehen.</b> Sie entscheiden. Wenn eine Fachstelle zuständig ist, nennen wir sie beim Namen – ohne Empfehlung eines Anbieters.</p>
+</section>
+<section id="satzung"><h2>Auszug aus dem Satzungsentwurf</h2>
+<div class="satzung">
+<b>§ 2 Zweck</b><br>Der Verein unterstützt Inhaber kleiner und mittlerer Unternehmen in Fragen der Betriebsführung durch erfahrene, ehrenamtlich tätige Unternehmer.<br><br>
+<b>§ 3 Aufgaben</b><br>Vertrauliches Erstgespräch, Orientierung, benannter nächster Schritt, neutraler Verweis an zuständige Stellen.<br><br>
+<b>§ 4 Grenzen</b><br>Keine Rechts-, Steuer- oder Insolvenzberatung. Keine Rechtsberatung im Einzelfall, keine Vertretung gegenüber Behörden.
+</div>
+</section>
+<section id="grenzen"><h2>Grenzen</h2>
+<p>Wir sind Inhaber, keine Anwälte, Steuerberater oder Insolvenzverwalter. Bei Fristen oder drohender Insolvenz verweisen wir sofort an die zuständige Stelle – in der Regel die Insolvenzsprechstunde der IHK.</p>
+</section>
+<section id="kontakt" style="border-bottom:0"><h2>Kontakt</h2>
+<p>Zwei Sätze zu Ihrem Anliegen genügen. Sie erhalten innerhalb von zwei Werktagen einen Terminvorschlag.</p>
+</section>
+</main></div>
+
+<div class="kontakt"><div class="wrap" style="display:flex;gap:30px;justify-content:space-between;flex-wrap:wrap;align-items:center">
+<div><h2 style="margin:0 0 6px">Ein Termin genügt für den Anfang.</h2>
+<p style="margin:0;color:#c3cbc9;font-size:14.5px">Keine Mitgliedschaft. Keine Rechnung. Keine Weitergabe.</p></div>
+<div><a class="btn" href="mailto:erstgespraech@verein-der-unternehmer.de?subject=Erstgespr%C3%A4ch">erstgespraech@verein-der-unternehmer.de</a></div>
+</div></div>
+<footer><div class="wrap">Verein der Unternehmer · Entwurf, kein eingetragener Verein · Impressum und Datenschutz sind Platzhalter</div></footer>
 </body>
 </html>
