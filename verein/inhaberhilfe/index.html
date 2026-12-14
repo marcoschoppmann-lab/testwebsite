@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inhaberhilfe – Erstgespräch für Inhaber (Entwurf)</title>
+<meta name="description" content="Entwurf: vertrauliches, unentgeltliches Erstgespräch für Inhaber kleiner und mittlerer Betriebe in München und Umland.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#101820">
+<style>
+.hero{padding:clamp(46px,6vw,84px) 0 clamp(30px,4vw,54px);border-bottom:1px solid var(--line)}
+.hero .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(26px,4vw,60px);align-items:start}
+.hero h1{font-size:clamp(2.2rem,4.4vw,3.5rem);line-height:1.06;letter-spacing:-.03em;font-weight:750}
+.hero h1 span{color:var(--accent)}
+.hero .lead{margin:20px 0 26px}
+.ctl{display:flex;gap:12px;flex-wrap:wrap}
+.facts{border-left:3px solid var(--accent);padding-left:18px}
+.facts p{font-size:14px;color:var(--ink2);margin-bottom:10px}
+.facts b{display:block;font-size:1.5rem;color:var(--ink);font-family:var(--font-h)}
+.band{background:var(--paper2);border-bottom:1px solid var(--line)}
+.band .in{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.band .it{padding:26px 22px;border-right:1px solid var(--line)}
+.band .it:last-child{border-right:0}
+.band h3{font-size:.95rem;margin-bottom:8px;color:var(--accent)}
+.band p{font-size:14.4px;color:var(--ink2)}
+.band p.det{margin-top:9px;font-size:13.2px;color:#6b7883}
+h2.sec{font-size:clamp(1.5rem,2.6vw,2.1rem);letter-spacing:-.02em;margin-bottom:22px}
+.steps{display:grid;gap:14px}
+.step{display:grid;grid-template-columns:52px 1fr;gap:18px;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:18px 20px}
+.step b{font-family:var(--font-l);font-size:11px;color:var(--accent);letter-spacing:.14em}
+.step h3{font-size:1.02rem;margin-bottom:4px}
+.step p{font-size:14.4px;color:var(--ink2)}
+.dark{background:var(--ink);color:#eef3f6}
+.dark ul{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px 26px}
+.dark li{font-size:14.4px;color:#c3cfd8;padding-left:16px;position:relative}
+.dark li::before{content:"";position:absolute;left:0;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.kontakt{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,52px)}
+.kontakt .box{background:var(--paper2);border:1px solid var(--line);border-radius:10px;padding:22px}
+footer.site{border-top:1px solid var(--line);padding:26px 0;font-size:12.5px;color:var(--ink2)}
+footer.site .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.hero .grid,.band .in,.kontakt,.dark ul{grid-template-columns:1fr}
+.band .it{border-right:0;border-bottom:1px solid var(--line)}}
+
+:root{
+  --ink:#101820; --ink-2:#43505c; --paper:#ffffff; --paper-2:#f2f5f7;
+  --line:#d6dee4; --accent:#0f6f7a; --accent-2:#8aa0ad;
+  --font-h:Inter,'Helvetica Neue',system-ui,sans-serif; --font-b:Inter,'Helvetica Neue',system-ui,sans-serif; --font-l:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-b);
+  font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 28px}
+.draft{background:#111;color:#eee;font-family:var(--font-l);font-size:11px;letter-spacing:.12em;
+  text-transform:uppercase;padding:7px 14px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.draft span:last-child{opacity:.6}
+h1,h2,h3{font-family:var(--font-h);font-weight:700;letter-spacing:-.02em;margin:0}
+p{margin:0}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:2px;
+  background:var(--accent);color:#fff;border:1px solid var(--accent);transition:transform .15s ease,opacity .15s ease}
+.btn:hover{transform:translateY(-1px);opacity:.94}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.eyebrow{font-family:var(--font-l);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+section{padding:clamp(54px,7vw,96px) 0}
+.lead{font-size:clamp(1.05rem,1.6vw,1.24rem);line-height:1.6;color:var(--ink-2);max-width:36em}
+.stamp{position:fixed;top:56px;right:18px;z-index:200;pointer-events:none;transform:rotate(-6deg);
+  border:2px solid currentColor;outline:1px solid currentColor;outline-offset:3px;border-radius:3px;
+  padding:7px 11px 8px;width:168px;color:#8c2c20;background:rgba(255,255,255,.82);
+  font-family:var(--font-l);font-size:9px;letter-spacing:.08em;text-transform:uppercase;opacity:.95}
+.stamp .k{display:block;opacity:.75;font-size:8px;letter-spacing:.18em;margin-bottom:3px}
+.stamp .n{display:block;text-transform:none;font-weight:700;font-size:11px;letter-spacing:.01em;margin-bottom:5px}
+.stamp .r{display:flex;justify-content:space-between;gap:8px;margin-top:4px}
+.stamp .r b{font-size:11px}
+.stamp .bar{display:block;height:2px;background:rgba(140,44,32,.2);margin-top:2px}
+.stamp .bar i{display:block;height:2px;background:currentColor}
+@media(max-width:760px){.stamp{top:auto;bottom:10px;right:8px;width:132px;font-size:8px;
+  transform:rotate(-4deg) scale(.94);transform-origin:100% 100%}}
+</style>
+</head>
+<body>
+<div class="stamp" role="note" aria-label="Prüfstempel: Griffigkeit 7 von 10, Verfügbarkeit 9 von 10"><span class="k">Prüfstempel</span><span class="n">Inhaberhilfe</span><span class="r"><span>Griffigkeit</span><b>7/10</b></span><span class="bar"><i style="width:70%"></i></span><span class="r"><span>Verfügbarkeit</span><b>9/10</b></span><span class="bar"><i style="width:90%"></i></span></div>
+<div class="draft"><span>Entwurf · Klar · Inhaberhilfe</span><span>Arbeitsstand 14.12.2026 · nicht veröffentlicht</span></div>
+<header class="hero"><div class="wrap"><div class="grid">
+<div><p class="eyebrow" style="color:var(--accent)">Klar · München und Umland</p>
+<h1>Hilfe von jemandem, <span>der es selbst führt.</span></h1>
+<p class="lead">Erfahrene Inhaber hören zu, sortieren die Lage und sagen, welcher Schritt als nächster dran ist. Vertraulich, unentgeltlich, ohne Mitgliedschaft.</p>
+<div class="ctl"><a class="btn" href="mailto:erstgespraech@inhaberhilfe.de?subject=Erstgespr%C3%A4ch">Erstgespräch vereinbaren</a>
+<a class="btn ghost" href="mailto:rueckruf@inhaberhilfe.de?subject=R%C3%BCckruf">Rückruf anfragen</a></div></div>
+<div class="facts"><p><b>1</b>Gespräch, kein Auftrag</p><p><b>0 €</b>Honorar und Provision</p><p><b>2 Tage</b>bis zum Terminvorschlag</p></div>
+</div></div></header>
+<div class="band"><div class="wrap"><div class="in"><div class="it"><h3>Vertraulich</h3><p>Was im Gespräch besprochen wird, bleibt im Gespräch.</p><p class="det">Keine Namen in Referenzen, keine Weitergabe an Dritte. Notizen entstehen nur, wenn Sie es möchten.</p></div><div class="it"><h3>Unentgeltlich</h3><p>Kein Verkaufsgespräch, keine Rechnung.</p><p class="det">Kein Honorar und keine Vermittlungsprovision, auch dann nicht, wenn aus dem Gespräch ein Auftrag entsteht.</p></div><div class="it"><h3>Klar begrenzt</h3><p>Wir benennen den nächsten Schritt, auch wenn er außerhalb des Vereins liegt.</p><p class="det">Ein Gespräch, keine Dauerbegleitung. Keine Rechts-, Steuer- oder Insolvenzberatung.</p></div></div></div></div>
+<section><div class="wrap"><h2 class="sec">Drei Etappen, ein Termin</h2><div class="steps"><div class="step"><b>01</b><div><h3>Einordnen</h3><p>Wir hören zu und fragen nach, bis die Lage klar ist: was läuft, was drückt, was zuerst.</p></div></div><div class="step"><b>02</b><div><h3>Orientieren</h3><p>Wir benennen zwei oder drei Wege mit ihren Folgen und sagen, welchen wir für den nächsten halten.</p></div></div><div class="step"><b>03</b><div><h3>Weitergehen</h3><p>Sie entscheiden. Wenn eine Fachstelle zuständig ist, nennen wir sie beim Namen — ohne Empfehlung eines Anbieters.</p></div></div></div></div></section>
+<section class="dark"><div class="wrap"><h2 style="color:#fff">Wo unsere Hilfe endet</h2>
+<ul><li>Keine Rechts-, Steuer- oder Insolvenzberatung.</li><li>Keine Dauerbegleitung und kein Projektgeschäft.</li><li>Keine Empfehlung einzelner Anbieter, auch nicht aus dem Netzwerk.</li><li>Bei Fristen oder drohender Insolvenz verweisen wir sofort an die zuständige Stelle.</li></ul></div></section>
+<section><div class="wrap"><div class="kontakt"><div>
+<h2 class="sec" style="margin-bottom:12px">Ein Termin genügt für den Anfang.</h2>
+<p class="lead">Zwei Sätze zu Ihrem Anliegen genügen. Sie erhalten innerhalb von zwei Werktagen einen Terminvorschlag.</p>
+</div><div class="box"><p style="font-family:var(--font-l);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)">Kontakt</p>
+<p style="margin-top:10px"><a href="mailto:erstgespraech@inhaberhilfe.de">erstgespraech@inhaberhilfe.de</a><br>
+<a href="mailto:rueckruf@inhaberhilfe.de">rueckruf@inhaberhilfe.de</a></p>
+<p style="margin-top:12px;font-size:13.5px;color:var(--ink2)">Keine Mitgliedschaft erforderlich.</p></div></div></div></section>
+<footer class="site"><div class="wrap row"><span>Inhaberhilfe · Entwurf, kein eingetragener Verein</span>
+<span>Impressum und Datenschutz sind Platzhalter</span></div></footer>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anpackwerk – Erstgespräch für Inhaber (Entwurf)</title>
+<meta name="description" content="Entwurf: vertrauliches, unentgeltliches Erstgespräch für Inhaber kleiner und mittlerer Betriebe in München und Umland.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2d29">
+<style>
+.hero{padding:clamp(48px,7vw,90px) 0 clamp(36px,5vw,64px);border-bottom:1px solid var(--line)}
+.hero .row{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,4vw,64px);align-items:end}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4.1rem);line-height:1.02}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{margin:22px 0 28px}
+.ctl{display:flex;gap:12px;flex-wrap:wrap}
+.kasten{border:1px solid var(--line);background:var(--paper2);padding:22px}
+.kasten h3{font-size:1rem;margin-bottom:8px}
+.kasten p{font-size:14.5px;color:var(--ink2)}
+.band{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+.band .it{padding:30px 26px;border-right:1px solid var(--line)}
+.band .it:last-child{border-right:0}
+.band h3{font-size:1.05rem;margin-bottom:8px;color:var(--accent)}
+.band p{font-size:14.6px;color:var(--ink2)}
+.band p.det{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);font-size:13.4px}
+h2.sec{font-size:clamp(1.7rem,3vw,2.5rem);margin-bottom:26px}
+.steps{display:grid;gap:0}
+.step{display:grid;grid-template-columns:90px 1fr;gap:24px;padding:26px 0;border-top:1px solid var(--line)}
+.step b{font-family:var(--font-h);font-size:2rem;color:var(--accent);line-height:1}
+.step h3{font-size:1.15rem;margin-bottom:6px}
+.step p{font-size:15px;color:var(--ink2);max-width:52ch}
+.dark{background:var(--ink);color:#f2f0e6}
+.dark h2{color:#fff}
+.dark ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.dark li{padding-left:26px;position:relative;color:#cfd6cf}
+.dark li::before{content:"—";position:absolute;left:0;color:var(--accent2)}
+.kontakt{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(26px,4vw,60px);align-items:start}
+footer.site{background:var(--ink);color:#9aa6a0;padding:38px 0;font-size:13px;border-top:1px solid rgba(255,255,255,.08)}
+footer.site .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:900px){.hero .row,.kontakt{grid-template-columns:1fr}.band{grid-template-columns:1fr}
+ .band .it{border-right:0;border-bottom:1px solid var(--line)}}
+
+:root{
+  --ink:#1d2d29; --ink-2:#4a5a53; --paper:#f6f4ea; --paper-2:#efece0;
+  --line:#d7d3c2; --accent:#62754c; --accent-2:#b98a4b;
+  --font-h:'Iowan Old Style',Palatino,Georgia,serif; --font-b:'Helvetica Neue',Inter,system-ui,sans-serif; --font-l:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-b);
+  font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:1140px;margin:0 auto;padding:0 28px}
+.draft{background:#111;color:#eee;font-family:var(--font-l);font-size:11px;letter-spacing:.12em;
+  text-transform:uppercase;padding:7px 14px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.draft span:last-child{opacity:.6}
+h1,h2,h3{font-family:var(--font-h);font-weight:700;letter-spacing:-.02em;margin:0}
+p{margin:0}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:2px;
+  background:var(--accent);color:#fff;border:1px solid var(--accent);transition:transform .15s ease,opacity .15s ease}
+.btn:hover{transform:translateY(-1px);opacity:.94}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.eyebrow{font-family:var(--font-l);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+section{padding:clamp(54px,7vw,96px) 0}
+.lead{font-size:clamp(1.05rem,1.6vw,1.24rem);line-height:1.6;color:var(--ink-2);max-width:36em}
+.stamp{position:fixed;top:56px;right:18px;z-index:200;pointer-events:none;transform:rotate(-6deg);
+  border:2px solid currentColor;outline:1px solid currentColor;outline-offset:3px;border-radius:3px;
+  padding:7px 11px 8px;width:168px;color:#8c2c20;background:rgba(255,255,255,.82);
+  font-family:var(--font-l);font-size:9px;letter-spacing:.08em;text-transform:uppercase;opacity:.95}
+.stamp .k{display:block;opacity:.75;font-size:8px;letter-spacing:.18em;margin-bottom:3px}
+.stamp .n{display:block;text-transform:none;font-weight:700;font-size:11px;letter-spacing:.01em;margin-bottom:5px}
+.stamp .r{display:flex;justify-content:space-between;gap:8px;margin-top:4px}
+.stamp .r b{font-size:11px}
+.stamp .bar{display:block;height:2px;background:rgba(140,44,32,.2);margin-top:2px}
+.stamp .bar i{display:block;height:2px;background:currentColor}
+@media(max-width:760px){.stamp{top:auto;bottom:10px;right:8px;width:132px;font-size:8px;
+  transform:rotate(-4deg) scale(.94);transform-origin:100% 100%}}
+</style>
+</head>
+<body>
+<div class="stamp" role="note" aria-label="Prüfstempel: Griffigkeit 8 von 10, Verfügbarkeit 8 von 10"><span class="k">Prüfstempel</span><span class="n">Anpackwerk</span><span class="r"><span>Griffigkeit</span><b>8/10</b></span><span class="bar"><i style="width:80%"></i></span><span class="r"><span>Verfügbarkeit</span><b>8/10</b></span><span class="bar"><i style="width:80%"></i></span></div>
+<div class="draft"><span>Entwurf · Werkstatt · Anpackwerk</span><span>Arbeitsstand 14.12.2026 · nicht veröffentlicht</span></div>
+<header class="hero"><div class="wrap"><div class="row">
+<div>
+<p class="eyebrow">Werkstatt · München und Umland</p>
+<h1>Anpacken,<br><em>wo es klemmt.</em></h1>
+<p class="lead">Erfahrene Inhaber sehen sich Ihren Betrieb an, sortieren die Lage und bringen den nächsten Schritt ins Laufen. Vertraulich, unentgeltlich, ohne Mitgliedschaft.</p>
+<div class="ctl"><a class="btn" href="mailto:erstgespraech@anpackwerk.de?subject=Erstgespr%C3%A4ch">Erstgespräch vereinbaren</a>
+<a class="btn ghost" href="mailto:rueckruf@anpackwerk.de?subject=R%C3%BCckruf">Rückruf anfragen</a></div>
+</div>
+<div class="kasten"><h3>Was Sie erwartet</h3><p>Ein Termin von 60 bis 90 Minuten, bei Ihnen im Betrieb oder am Telefon. Zwei erfahrene Inhaber, keine Unterlagen nötig.</p>
+<p style="margin-top:12px">Ergebnis: eine sortierte Lage und ein benannter nächster Schritt.</p></div>
+</div></div></header>
+<div class="wrap"><div class="band"><div class="it"><h3>Vertraulich</h3><p>Was im Gespräch besprochen wird, bleibt im Gespräch.</p><p class="det">Keine Namen in Referenzen, keine Weitergabe an Dritte. Notizen entstehen nur, wenn Sie es möchten.</p></div><div class="it"><h3>Unentgeltlich</h3><p>Kein Verkaufsgespräch, keine Rechnung.</p><p class="det">Kein Honorar und keine Vermittlungsprovision, auch dann nicht, wenn aus dem Gespräch ein Auftrag entsteht.</p></div><div class="it"><h3>Klar begrenzt</h3><p>Wir benennen den nächsten Schritt, auch wenn er außerhalb des Vereins liegt.</p><p class="det">Ein Gespräch, keine Dauerbegleitung. Keine Rechts-, Steuer- oder Insolvenzberatung.</p></div></div></div>
+<section><div class="wrap"><h2 class="sec">Drei Etappen, ein Termin</h2><div class="steps"><div class="step"><b>01</b><div><h3>Einordnen</h3><p>Wir hören zu und fragen nach, bis die Lage klar ist: was läuft, was drückt, was zuerst.</p></div></div><div class="step"><b>02</b><div><h3>Orientieren</h3><p>Wir benennen zwei oder drei Wege mit ihren Folgen und sagen, welchen wir für den nächsten halten.</p></div></div><div class="step"><b>03</b><div><h3>Weitergehen</h3><p>Sie entscheiden. Wenn eine Fachstelle zuständig ist, nennen wir sie beim Namen — ohne Empfehlung eines Anbieters.</p></div></div></div></div></section>
+<section class="dark"><div class="wrap"><h2>Wo unsere Hilfe endet</h2>
+<p style="color:#cfd6cf;max-width:44em">Wir sind Inhaber, keine Anwälte, Steuerberater oder Insolvenzverwalter. Das sagen wir lieber vorher als im Gespräch.</p>
+<ul><li>Keine Rechts-, Steuer- oder Insolvenzberatung.</li><li>Keine Dauerbegleitung und kein Projektgeschäft.</li><li>Keine Empfehlung einzelner Anbieter, auch nicht aus dem Netzwerk.</li><li>Bei Fristen oder drohender Insolvenz verweisen wir sofort an die zuständige Stelle.</li></ul></div></section>
+<section><div class="wrap"><div class="kontakt"><div>
+<h2 class="sec" style="margin-bottom:14px">Ein Termin genügt für den Anfang.</h2>
+<p class="lead">Schreiben Sie zwei Sätze zu Ihrem Anliegen, oder lassen Sie sich zurückrufen. Sie erhalten innerhalb von zwei Werktagen einen Terminvorschlag.</p>
+</div><div class="kasten"><h3>Kontakt</h3>
+<p>E-Mail: <a href="mailto:erstgespraech@anpackwerk.de">erstgespraech@anpackwerk.de</a><br>
+Rückruf: <a href="mailto:rueckruf@anpackwerk.de">rueckruf@anpackwerk.de</a></p>
+<p style="margin-top:12px">Bitte keine Geschäftsunterlagen im ersten Schritt. Keine Mitgliedschaft erforderlich.</p></div></div></div></section>
+<footer class="site"><div class="wrap row"><span>Anpackwerk · Entwurf, kein eingetragener Verein</span>
+<span>Impressum und Datenschutz sind Platzhalter.</span></div></footer>
+</body>
+</html>
