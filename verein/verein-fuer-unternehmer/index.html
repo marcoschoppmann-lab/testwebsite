@@ -269,7 +269,20 @@
 .variants a[aria-current]{margin-right:4px}
 .variants a{font-size:12px}
 </style>
-<style id="traeger-css">
+<style id="angebot-css">
+#angebot{overflow-x:clip}
+#angebot *{box-sizing:border-box}
+#angebot .drei{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,30px);margin:26px 0 14px}
+#angebot .drei>div{padding:18px 20px;border:1px solid rgba(0,0,0,.13);border-radius:2px;background:rgba(255,255,255,.42)}
+#angebot .k{margin:0 0 6px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#8a5a2b}
+#angebot h3{margin:0 0 8px;font-size:1.05rem;font-weight:700;color:#1b2320}
+#angebot .drei p{margin:0;font-size:14.5px;line-height:1.66;color:#3f4a46}
+#angebot ol{margin:14px 0 10px;padding-left:22px;font-size:15px;line-height:1.7;color:#3f4a46}
+#angebot li{margin:0 0 6px}
+#angebot .fuss{margin:0;font-size:13.5px;line-height:1.6;color:#6d6a5f}
+#angebot .titel{margin:0 0 10px;font-size:1.05rem;font-weight:700;color:#1b2320}
+@media(max-width:1160px){#angebot .drei{grid-template-columns:1fr}}
+</style><style id="traeger-css">
 #traeger{overflow-x:clip}
 #traeger *{box-sizing:border-box}
 #traeger .tg{display:grid;grid-template-columns:300px 1fr;gap:clamp(24px,4vw,54px);align-items:start}
@@ -364,7 +377,7 @@
             <a class="btn" href="mailto:erstgespraech@verein-fuer-unternehmer.de?subject=Erstgespr%C3%A4ch"><span>Erstgespräch vereinbaren</span></a>
             <a class="btn ghost" href="mailto:rueckruf@verein-fuer-unternehmer.de?subject=R%C3%BCckruf%20anfragen"><span>Rückruf anfragen</span></a>
           </div>
-          <p class="meta reveal" style="--d:.3s">Keine Mitgliedschaft erforderlich · Bitte keine Geschäftsunterlagen im ersten Schritt</p>
+          <p class="meta reveal" style="--d:.3s">Mitgliedschaft freiwillig · Bitte keine Geschäftsunterlagen im ersten Schritt</p>
         </div>
 
         <aside class="aushang reveal" style="--d:.18s" aria-label="Aushang: das Wichtigste in Kürze">
@@ -396,7 +409,7 @@
             <li>Ein Gespräch von 60 bis 90 Minuten, persönlich oder telefonisch.</li>
             <li>Sortieren, was Ursache ist und was Folge.</li>
             <li>Ein konkret benannter nächster Schritt mit Verantwortlichem.</li>
-            <li>Kein Honorar, keine Vermittlungsprovision, keine Mitgliedschaft.</li>
+            <li>Kein Honorar, keine Vermittlungsprovision, keine Mitgliedschaftspflicht.</li>
             <li>Stillschweigen über alles, was im Gespräch gesagt wird.</li>
           </ul>
         </div>
@@ -537,7 +550,35 @@
     </div>
   </section>
 
-  <section id="traeger" style="padding:clamp(38px,5vw,68px) 0;border-top:1px solid rgba(0,0,0,.14)">
+  <section id="angebot" style="padding:clamp(38px,5vw,68px) 0;border-top:1px solid rgba(0,0,0,.14)">
+<div style="box-sizing:border-box;width:100%;max-width:1140px;margin:0 auto;padding:0 28px">
+<p style="margin:0 0 6px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#6d6a5f">Angebot</p>
+<h2 style="margin:0 0 12px;font-size:clamp(1.4rem,2.6vw,1.95rem);line-height:1.2;font-weight:400;color:#1b2320">Erst ein Gespräch. Dann, wenn es passt, zwei Tage.</h2>
+<p style="margin:0 0 4px;font-size:15.5px;line-height:1.68;color:#3f4a46">Jeder Weg beginnt mit dem Erstgespräch: 60 bis 90 Minuten, vertraulich, unentgeltlich. Erst danach – und nur wenn die Voraussetzungen erfüllt sind – kann das zweitägige Soforthilfeprogramm beantragt werden.</p>
+<div class="drei">
+<div><p class="k">Tag 1</p><h3>Verstehen</h3><p>Wir nehmen Ihre Lage auf: akute Risiken, Fristen, Zahlungsdruck. Wir sehen uns Zahlen, Abläufe und die Menschen an – und trennen, was Symptom ist und was Ursache.</p></div>
+<div><p class="k">Tag 2</p><h3>Anpacken</h3><p>Wir setzen Prioritäten und stoßen an, was sofort geht: Gespräche mit Bank, Krankenkasse, Finanzamt oder Lieferanten vorbereiten und, wo sinnvoll, begleiten. Was Sie selbst tun können, bleibt bei Ihnen.</p></div>
+<div><p class="k">Danach</p><h3>Übergeben</h3><p>Sie bekommen einen benannten nächsten Schritt, klare Zuständigkeiten und, wenn eine Fachstelle zuständig ist, einen Verweis. Wer eine Fachperson hinzuzieht, entscheidet selbst.</p></div>
+</div>
+<p class="fuss">Zwei Tage lösen keine Krise. Sie schaffen Ordnung, Prioritäten und einen Anfang. Auslagen für Fahrt und Übernachtung stimmen wir vorher ab.</p>
+
+<h2 style="margin:46px 0 10px;font-size:clamp(1.3rem,2.3vw,1.7rem);line-height:1.2;font-weight:400;color:#1b2320">Wer aufgenommen wird</h2>
+<ol>
+<li>Der Wille, wirklich etwas zu verändern.</li>
+<li>Die Kompetenz des Vereins für Ihr Problem: jemand aus dem Netzwerk kennt diese Lage.</li>
+<li>Die Aussicht, dass sich der Betrieb innerhalb eines Jahres wieder trägt.</li>
+<li>Eine Atmosphäre des Vertrauens.</li>
+<li>Ein freier Platz im Netzwerk.</li>
+</ol>
+<p class="fuss">Ist ein Kriterium nicht erfüllt, sagen wir das im Erstgespräch und nennen eine zuständige Stelle.</p>
+
+<h2 style="margin:46px 0 10px;font-size:clamp(1.3rem,2.3vw,1.7rem);line-height:1.2;font-weight:400;color:#1b2320">Fördermitgliedschaft</h2>
+<p style="margin:0 0 12px;font-size:15px;line-height:1.68;color:#3f4a46">Der Verein arbeitet ehrenamtlich, die Hilfe bleibt für alle unentgeltlich. Wer den Verein tragen will, kann Fördermitglied werden: 800 Euro im Monat.</p>
+<p style="margin:0;font-size:15px;line-height:1.68;color:#3f4a46"><strong>Fördermitglied in Not:</strong> Freie Plätze im Netzwerk sind begrenzt. Wer in einer Krise steht und nicht warten kann, kann die Fördermitgliedschaft für die Dauer der Krise nutzen und erhält sofortigen Zugang zum Netzwerk.</p>
+</div>
+</section>
+
+<section id="traeger" style="padding:clamp(38px,5vw,68px) 0;border-top:1px solid rgba(0,0,0,.14)">
 <div style="box-sizing:border-box;width:100%;max-width:1140px;margin:0 auto;padding:0 28px">
 <p style="margin:0 0 6px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#6d6a5f">Träger des Vereins</p>
 <h2 style="margin:0 0 24px;font-size:clamp(1.4rem,2.6vw,1.95rem);line-height:1.2;font-weight:400;color:#1b2320">Ich habe selbst vor dieser Frage gesessen.</h2>
